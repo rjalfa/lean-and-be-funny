@@ -1,0 +1,18 @@
+name: Lean 4
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          use-mathlib-cache: false
+      - name: Compile proofs
+        run: lean proofs/hvk_is_chhaka.lean4
