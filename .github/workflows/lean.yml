@@ -15,4 +15,4 @@ jobs:
           auto-config: false
           use-mathlib-cache: false
       - name: Compile proofs
-        run: lean proofs/hvk_is_chhaka.lean4
+        run: lean proofs/hvk_is_chhaka.lean
